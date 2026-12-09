@@ -1,0 +1,317 @@
+html, body {
+    font-size: 100%;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+
+.menu {
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(44, 99, 148);
+    text-align: center;
+}
+
+
+.sousMenu {
+    font-size: 15px;
+}   
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.boutonMenu a:hover {
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.boutonMenu {
+    display: inline-flex;
+    justify-content: space-evenly;
+    list-style: none;
+    width: 25%;
+}
+
+.ecrit_menu {
+    display: flex;
+    justify-content: end;
+    border: solid yellow;
+    text-align: center;
+    
+}
+
+.sortie_recente {
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    border: solid black;
+    height: auto;    
+    
+
+}   
+
+.titre {
+    display: flex;
+    justify-content: center;
+    border: solid green;
+    left: 200px;
+}
+
+.vitrine {
+    border: solid red;
+    display: flex;
+    aspect-ratio: 2/3;
+    overflow: hidden;
+    margin: 20px;
+    top: 120px;
+    
+    
+}
+
+.slider {
+
+    display: flex;
+    animation: defiler 20s infinite ease-in-out;
+    width: 200%;
+    height: auto;
+}
+
+.slider img {
+    flex-shrink: 0;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+@keyframes defiler {
+  0%, 10% {
+    transform: translateX(0%);
+  }
+  15%, 25% {
+    transform: translateX(-100%);
+  }
+  30%, 40% {
+    transform: translateX(-200%);
+  }
+  
+  45%, 55% {
+    transform: translate(-300%);
+  }
+
+  60%, 70% {
+    transform: translate(-400%);
+  }
+
+  75%, 85% {
+    transform: translate(-500%);
+  }
+
+  90%, 95% {
+    transform: translate(-600%);
+  }
+
+  100% {
+    transform: translateX(-700%);
+  }
+}
+
+.bottom-page {
+    margin-top: auto;
+    padding: 15px 0;
+    background-color: #d9d7d7;
+    width: 100%;
+    text-align: center;
+}
+
+.bottom-page ul li {
+    float: left;
+    width: 50%;
+    position: relative;
+    list-style-type: none;
+    
+}
+
+
+.topAnime {
+    margin: 20px;
+    padding: 20px;
+    border: solid;
+    border-color: aquamarine;
+    top: 120px;
+    left: 10%;
+    width: 90%;
+    height: 75%;
+}
+
+.entete {
+    border: solid;
+    top: 5%;
+    height: 5%;
+    text-align: center;
+    border-color: rgb(255, 13, 0);
+}
+
+.subtete {
+    display: flex;
+    border: solid;
+    border-color: rgb(254, 8, 144); 
+    gap: 20px;
+    margin-top: 10px;
+    padding: 15px;
+}
+
+.listeAnime {
+    display: flex;
+    flex-wrap: wrap;
+    border: solid;
+    border-color: blue;
+    gap: 5px;
+    top: 15%;
+    left: 2%;
+    width: 70%;
+}
+
+.anime {
+    display: flex;
+    flex-wrap: wrap;
+    overflow-wrap: anywhere;
+    justify-content: center;
+    border: solid;
+    border-color: rgb(255, 255, 0);
+    width: 24%;
+    align-items: flex-start;
+}
+
+.anime a {
+    display: flex;
+    border: solid;
+    text-align: center;
+    border-color: blueviolet;
+    color: black;
+}
+
+
+.anime img {
+    display: flex;
+    border: solid;
+    border-color: seagreen;
+    width: 70%;
+    object-fit: cover;
+    aspect-ratio: 2/3;
+    transition: transform 0.5s;
+}
+
+.anime  img:hover  {
+    transform: scale(1.1);
+}
+
+
+
+.detailAnime {
+    display: flex;
+    border: solid;
+    border-color: chartreuse; 
+    left: 10px;
+    width: 28%;
+}
+
+.detailAnimeHover {
+    position: absolute;
+    border: solid;
+    border-color: violet;
+    left: 67%;
+    top: 25%;
+}
+
+
+.listeFAQ {
+    position: absolute;
+    top: 130px;
+    background-color: brown;
+    left: 20px;
+    width: 80%;
+    height: 72%;
+}
+
+.listeFAQ ul li {
+    position: relative;
+    color: black;
+    list-style-type: none;
+}
+.licence {
+    background-color: blueviolet;
+    position: absolute;
+    top: 100px;
+    left: 25%;
+    width: 50%;
+    height: 80px;
+}
+.licence ul li{
+    
+    text-align: center;
+    width: 100%;
+    list-style-type: none;
+    
+}
+
+.menu-accordeon {
+  padding:0;
+  margin:0;
+  list-style:none;
+  text-align: center;
+  width: 180px;
+  color :blue;
+}
+.menu-accordeon ul {
+  padding:0;
+  margin:0;
+  list-style:none;
+  text-align: center;
+}
+
+.menu-accordeon li li {
+   max-height:0;
+   overflow: hidden;
+   transition: all .5s;
+   border-radius:0;
+   background: #444;
+   box-shadow: none;
+   border:none;
+   margin:0
+}
+
+
+.menu-accordeon a {
+  display:block;
+  text-decoration: none;
+  color: #fff;
+  padding: 8px 0;
+  font-family: verdana;
+  font-size:1.2em
+}
+.menu-accordeon ul li a, #menu-accordeon li:hover li a {
+  font-size:1em
+}
+
+.menu-accordeon li li:hover {
+   background: #999;
+}
+.menu-accordeon ul li:last-child {
+   border-radius: 0 0 6px 6px;
+   border:none;
+}
+.menu-accordeon li:hover li {
+  max-height: 15em;
+}

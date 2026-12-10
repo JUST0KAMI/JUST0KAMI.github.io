@@ -46,10 +46,16 @@ h1 {
 
 .ecrit_menu {
     display: flex;
-    justify-content: end;
+    justify-content: space-between;
     border: solid yellow;
     text-align: center;
     
+}
+.ecrit {
+    display: flex;
+    flex-direction: column;
+    border: solid blue;
+    border-radius: 20px;
 }
 
 .sortie_recente {

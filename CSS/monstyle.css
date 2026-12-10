@@ -46,7 +46,7 @@ h1 {
 
 .ecrit_menu {
     display: inline-flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
     border: solid yellow;
     text-align: center;
     

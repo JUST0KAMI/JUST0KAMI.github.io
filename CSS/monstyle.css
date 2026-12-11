@@ -39,14 +39,14 @@ h1 {
 
 .boutonMenu {
     display: inline-flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
     list-style: none;
     width: 25%;
 }
 
 .ecrit_menu {
     display: inline-flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
     border: solid yellow;
     text-align: center;
     

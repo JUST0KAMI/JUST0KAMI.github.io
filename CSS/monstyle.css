@@ -39,7 +39,7 @@ h1 {
 
 .boutonMenu {
     display: inline-flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
     list-style: none;
     width: 25%;
 }

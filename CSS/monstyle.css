@@ -56,6 +56,7 @@ h1 {
     flex-direction: column;
     border: solid blue;
     border-radius: 20px;
+    width: 50%;
 }
 
 .sortie_recente {

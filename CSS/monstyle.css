@@ -49,6 +49,8 @@ h1 {
     justify-content: space-around;
     border: solid yellow;
     text-align: center;
+    width: 50%;
+    height: 50%;
     
 }
 .ecrit {
@@ -56,8 +58,7 @@ h1 {
     flex-direction: column;
     border: solid blue;
     border-radius: 20px;
-    width: 50%;
-    height: 50%;
+    
 }
 
 .sortie_recente {

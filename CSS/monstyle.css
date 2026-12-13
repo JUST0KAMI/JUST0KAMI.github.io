@@ -50,7 +50,7 @@ h1 {
     border: solid yellow;
     text-align: center;
     width: 50%;
-    height: 40%;
+    height: auto;
     
 }
 .ecrit {
@@ -93,7 +93,7 @@ h1 {
 
     display: flex;
     animation: defiler 20s infinite ease-in-out;
-    width: 200%;
+    width: 100%;
     height: auto;
 }
 

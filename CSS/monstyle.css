@@ -120,7 +120,12 @@ h1 {
     display: flex;
     justify-content: flex-start;
     font-size: inherit;
-    
+
+}
+
+.genre {
+    display: inline-flex;
+    border: solid red;
 }
 
 

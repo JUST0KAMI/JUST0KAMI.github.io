@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slider</title>
+  <link rel="stylesheet" href="test.css" media="screen">
+</head>
+<body>
+
+  <div class="hero-slider">
+    <!-- Boutons radio cachés -->
+    <input type="radio" name="slider" id="slide1" checked>
+    <input type="radio" name="slider" id="slide2">
+    <input type="radio" name="slider" id="slide3">
+
+    <!-- Conteneur des slides -->
+    <div class="slides">
+
+      <!-- SLIDE 1 -->
+      <div class="slide" style="background-image: url('tokyo-revengers.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+          <div class="status-badge">
+            <span class="play-icon">&#9654;</span> SAISON 4 EN COURS
+          </div>
+          <h1 class="title">TOKYO REVENGERS</h1>
+          <div class="tags">
+            <span>AMOUR</span>
+            <span>DÉLINQUANCE</span>
+            <span>ÉCOLE</span>
+            <span>MORT</span>
+            <span>VENGEANCE</span>
+          </div>
+          <p class="synopsis">
+            À 26 ans, Takemichi a le sentiment d'avoir déjà raté sa vie. Vivotant de petits boulots ingrats tout juste bons à payer le loyer d'un studio miteux, il se lamente sur le désert de sa vie amoureuse lorsqu'il apprend la mort de Hinata, la seule petite amie qu'il ait eue.
+          </p>
+          <div class="actions">
+            <a href="#" class="btn">&#9654; VISIONNER EN VOSTFR <span class="flag flag-jp"></span></a>
+            <a href="#" class="btn">&#9654; VISIONNER EN VF <span class="flag flag-fr"></span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="slide" style="background-image: url('anime2.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+          <div class="status-badge">
+            <span class="play-icon">&#9654;</span> SAISON 2 DISPONIBLE
+          </div>
+          <h1 class="title">JUJUTSU KAISEN</h1>
+          <div class="tags">
+            <span>ACTION</span>
+            <span>SURNATUREL</span>
+            <span>ÉCOLE</span>
+            <span>DÉMONS</span>
+          </div>
+          <p class="synopsis">
+            Souffrant d'une force physique hors du commun, Yuji Itadori passe ses journées au club d'occultisme. Sa vie bascule lorsqu'il avale une relique maudite pour sauver ses amis.
+          </p>
+          <div class="actions">
+            <a href="#" class="btn">&#9654; VISIONNER EN VOSTFR <span class="flag flag-jp"></span></a>
+            <a href="#" class="btn">&#9654; VISIONNER EN VF <span class="flag flag-fr"></span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="slide" style="background-image: url('anime3.jpg');">
+        <div class="overlay"></div>
+        <div class="content">
+          <div class="status-badge">
+            <span class="play-icon">&#9654;</span> NOUVEAUX ÉPISODES
+          </div>
+          <h1 class="title">SOLO LEVELING</h1>
+          <div class="tags">
+            <span>ACTION</span>
+            <span>AVENTURE</span>
+            <span>FANTASY</span>
+            <span>MONSTRES</span>
+          </div>
+          <p class="synopsis">
+            Dans un monde où des chasseurs dotés de pouvoirs magiques affrontent des monstres mortels, Sung Jinwoo est connu comme le plus faible de toute l'humanité.
+          </p>
+          <div class="actions">
+            <a href="#" class="btn">&#9654; VISIONNER EN VOSTFR <span class="flag flag-jp"></span></a>
+            <a href="#" class="btn">&#9654; VISIONNER EN VF <span class="flag flag-fr"></span></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Flèches Précédent / Suivant par slide -->
+    <div class="arrows arrows-1">
+      <label for="slide3" class="prev">&#10094;</label>
+      <label for="slide2" class="next">&#10095;</label>
+    </div>
+    <div class="arrows arrows-2">
+      <label for="slide1" class="prev">&#10094;</label>
+      <label for="slide3" class="next">&#10095;</label>
+    </div>
+    <div class="arrows arrows-3">
+      <label for="slide2" class="prev">&#10094;</label>
+      <label for="slide1" class="next">&#10095;</label>
+    </div>
+
+    <!-- Puces de navigation en bas -->
+    <div class="dots">
+      <label for="slide1"></label>
+      <label for="slide2"></label>
+      <label for="slide3"></label>
+    </div>
+  </div>
+
+</body>
+</html>

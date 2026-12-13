@@ -179,17 +179,16 @@ h1 {
 }
 
 .bottom-page {
-    margin-top: auto;
-    padding: 15px 0;
+    display: inline-flex;
+    justify-content: space-evenly;
     background-color: #11002798;
     width: 100%;
     text-align: center;
 }
 
 .bottom-page ul li {
-    float: left;
+    display: flex;
     width: 50%;
-    position: relative;
     list-style-type: none;
     
 }

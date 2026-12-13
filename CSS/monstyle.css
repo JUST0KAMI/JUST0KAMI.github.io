@@ -73,7 +73,7 @@ h1 {
 
 .slides {
   display: flex;
-  width: 500%;
+  width: 100%;
   height: 100%;
   animation: defiler 20s infinite ease-in-out;
 }

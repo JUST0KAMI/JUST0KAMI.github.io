@@ -90,6 +90,7 @@ h1 {
 .slider {
 
     display: flex;
+    border: solid cyan;
     border-radius: 10%;
     animation: defiler 20s infinite ease-in-out;
     width: 100%;
@@ -98,6 +99,7 @@ h1 {
 
 .slider img {
     flex-shrink: 0;
+    border: solid green;
     border-radius: 10%;
     width: 100%;
     height: auto;

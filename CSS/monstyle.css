@@ -117,7 +117,7 @@ a:hover {
     padding: 24px 36px;
     color: #fff;
     background: linear-gradient(to right, rgba(11, 15, 25, 0.95) 0%, rgba(11, 15, 25, 0) 80%);
-    z-index: 1;
+    
 }
 
 .caption-content {

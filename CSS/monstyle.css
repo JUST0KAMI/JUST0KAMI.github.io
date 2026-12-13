@@ -134,6 +134,13 @@ h1 {
   }
 }
 
+.new {
+    display: inline-flex;
+    justify-content: space-between;
+    border: solid purple;
+    width: 100%;
+    
+}
 .bottom-page {
     margin-top: auto;
     padding: 15px 0;

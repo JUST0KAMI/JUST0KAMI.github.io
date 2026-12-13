@@ -149,7 +149,7 @@ h1 {
 }
 
 
-.btn-watch {
+.bouton-visionner {
     padding: 10px 20px;
     font-weight: bold;
     color: #fff;
@@ -188,12 +188,12 @@ h1 {
 }
 
 .news-card:hover {
-  transform: translateY(-4px); /* Légère élévation au survol */
+  transform: translateY(-4px); 
 }
 
 .newsImg {
   width: 100%;
-  aspect-ratio: 16 / 10; /* Format rectangulaire en haut de la carte */
+  aspect-ratio: 16 / 10; 
   overflow: hidden;
 }
 
@@ -207,7 +207,6 @@ h1 {
 .news-body {
   display: flex;
   flex-direction: column;
-  flex-grow: 1; /* Permet à la date de rester toujours calée tout en bas */
 }
 
 .newsTitre {

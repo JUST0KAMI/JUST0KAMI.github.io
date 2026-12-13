@@ -173,16 +173,14 @@ a:hover {
     100%      { transform: translateX(-80%); }
 }
 
-.news-section {
-    display: flex;
-    justify-content: center;
-}
 .news {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 24px;
     padding: 20px;
+    width: 100%;       
+    
 }
 
 .news h1,
@@ -190,8 +188,9 @@ a:hover {
     width: 100%;
     text-align: center;
     color: #be84f5;
-    margin-bottom: 10px;
+    margin: 0 0 16px 0;
 }
+
 
 .news-card {
     width: 280px;

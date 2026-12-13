@@ -61,8 +61,8 @@ h1 {
 
 .slider {
     width: 100%;
-    max-width: 1400px;
-    height: clamp(340px, 32vw, 500px);
+    max-width: 1000px;                 /* Était à 1400px : réduit la largeur */
+    height: clamp(260px, 25vw, 380px); /* Était à (340px, 32vw, 500px) : réduit la hauteur */
     overflow: hidden;
     border-radius: 16px;
 }

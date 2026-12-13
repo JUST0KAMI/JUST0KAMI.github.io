@@ -208,27 +208,18 @@ h1 {
     border: solid purple;
 }
 
-.newsTitre {
-    display: flex;
-    border: solid red;
-}
-
 .newsAffiche {
     display: flex;
+    justify-content: space-evenly;
     border: solid pink;
 }
 
 .newsImg {
     display: flex;
-    border: solid orange;
-    width: 100%;
-    height: auto;
+    border: solid brown;
 }
 
-.newsImg img {
-    width: 100%;
-    height: auto;
-}
+
 
 .bottom-page {
     margin-top: auto;

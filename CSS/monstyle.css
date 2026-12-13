@@ -63,7 +63,7 @@ h1 {
 .sortie_recente {
     display: flex;
     flex-direction: column;
-    width: 20%;
+    width: 10%;
     border: solid black;
     height: auto;    
     

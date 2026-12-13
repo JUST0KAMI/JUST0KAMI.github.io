@@ -170,7 +170,8 @@ h1 {
 }
 
 .bottom-page ul li {
-    display: flex;
+    display: inline-flex;
+    justify-content: space-evenly;
     width: 50%;
     list-style-type: none;
     

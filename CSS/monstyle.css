@@ -142,7 +142,7 @@ h1 {
     margin: 0;
     color: #cbd5e1;
     line-height: 1.4;
-    max-height: 4.2em;
+    max-height: 4em;
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
@@ -216,7 +216,7 @@ h1 {
     margin: 0;
     padding: 24px 20px;
     font-family: system-ui, -apple-system, sans-serif;
-    font-size: 1.05rem;
+    font-size: 1rem;
     font-weight: 500;
     line-height: 1.45;
     color: #be84f5;
@@ -225,7 +225,7 @@ h1 {
 
 .news h1 {
     color: white;
-    
+
 }
 /* -------------------------------------------------------------------------- */
 

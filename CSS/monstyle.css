@@ -60,7 +60,7 @@ h1 {
   display: flex;
   justify-content: center;
   width: 100%;
-  padding: 20px 0; /* Remplace height: 10% */
+  height: 10%;
 }
 
 .slider {

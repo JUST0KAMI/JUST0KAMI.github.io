@@ -49,8 +49,6 @@ h1 {
     justify-content: space-around;
     border: solid yellow;
     text-align: center;
-    width: 100%;
-    height: 30%;
     
 }
 .ecrit {
@@ -135,36 +133,7 @@ h1 {
   }
 }
 --------------------------------------------------------------------------------------------- NEWS --------------------------------------------------------------------------------------------------------------------------------
-.news {
-    display: inline-flex;
-    border: solid purple;
-    
-    
-}
 
-.newsTitre {
-    display: flex;
-    border: solid light green;
-    width: 10%;
-
-}
-
-.newsAffiche {
-    display: flex;
-    justify-content: space-evenly;
-    border: solid orange;
-
-}
-
-.newsImg {
-    display: flex;
-    border: solid cyan;
-}
-
-.newsImg img {
-    display: flex;
-    border: solid light blue;
-}
 --------------------------------------------------------------------------------------------- BOTTOM PAGE --------------------------------------------------------------------------------------------------------------------------------
 .bottom-page {
     margin-top: auto;

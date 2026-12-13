@@ -146,8 +146,8 @@ h1 {
     padding: 6px 12px;
     font-family: system-ui, -apple-system, sans-serif;
     color: #e2e8f0;
-    background-color: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: rgba(120, 19, 214, 0.08);
+    border: 1px solid rgba(47, 8, 70, 0.719);
     border-radius: 6px;
     backdrop-filter: blur(6px);
 }

@@ -72,6 +72,10 @@ h1 {
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
 }
 
+.slider:hover .slides {
+  animation-play-state: paused; /* Pause au survol */
+}
+
 .slides {
   display: flex;
   width: 400%; /* 100% x nombre d'images (ici 4 dont 1 clone pour la boucle) */
@@ -79,16 +83,29 @@ h1 {
   animation: defilement 12s infinite ease-in-out;
 }
 
-.slider:hover .slides {
-  animation-play-state: paused; /* Pause au survol */
+.slide {
+  position: flex; 
+  width: 25%;     /* 100% / 4 slides */
+  height: 100%;
+  flex-shrink: 0;
 }
 
-.slides img {
+.slide img {
   width: 25%; /* 100% / 4 images */
   height: 100%;
   object-fit: cover; /* Remplit le cadre sans déformation */
   flex-shrink: 0;
 }
+
+.caption {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+
+
+
+
 
 @keyframes defilement {
   0%, 25% {

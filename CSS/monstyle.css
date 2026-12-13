@@ -76,8 +76,8 @@ h1 {
 }
 
 .vitrine {
-    border: solid red;
     display: flex;
+    border: solid red;
     aspect-ratio: 2/3;
     overflow: hidden;
     margin: 20px;

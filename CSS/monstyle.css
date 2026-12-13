@@ -52,35 +52,20 @@ h1 {
     list-style: none;
     width: 25%;
 }
-
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 .ecrit_menu {
     display: inline-flex;
-    justify-content: end;
-    justify-content: space-around;
+    justify-content: center;
     border: solid yellow;    
 }
-
-
-.ecrit {
-    display: flex;
-    flex-direction: column;
-    border: solid blue;
-    border-radius: 30px;
-    text-align: center;
-    width: 50%;
-    height: auto;
-
-}
-
 
 .sortie_recente {
     display: flex;
     flex-direction: column;
-    width: 15%;
+    width: 60%;
     border: solid black;
     height: auto;    
     
-
 }   
 
 .titre {
@@ -147,7 +132,7 @@ h1 {
     transform: translateX(-700%);
   }
 }
-
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
 .news {
     display: inline-flex;
     justify-content: space-evenly;

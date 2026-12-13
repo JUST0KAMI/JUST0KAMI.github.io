@@ -375,3 +375,175 @@ h1 {
     width: 100%;
     list-style-type: none;
 }
+
+
+/* ==========================================================================
+   VERSION MOBILE & TABLETTE (écrans de moins de 768px)
+   ========================================================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* --- MENU --- */
+    .menu {
+        height: auto;
+        padding: 12px 10px;
+    }
+
+    .menu h1 {
+        margin: 0 0 10px 0;
+        font-size: 22px;
+    }
+
+    .sousMenu ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+        gap: 10px;
+    }
+
+    .boutonMenu {
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+
+    /* --- SLIDER --- */
+    .sortie_recente {
+        padding: 10px 12px;
+    }
+
+    .slider {
+        height: 430px; /* Plus haut sur mobile pour laisser la place au texte */
+        border-radius: 12px;
+    }
+
+    .slide img {
+        object-position: center top;
+    }
+
+    .caption {
+        justify-content: flex-end; /* Texte placé en bas de l'image */
+        padding: 16px;
+        /* Dégradé du bas vers le haut pour lire le texte sur l'image */
+        background: linear-gradient(to top, rgba(11, 15, 25, 0.98) 25%, rgba(11, 15, 25, 0.45) 75%, rgba(11, 15, 25, 0.1) 100%);
+    }
+
+    .caption-content {
+        max-width: 100%;
+        gap: 6px;
+    }
+
+    .caption-content h1,
+    .caption-content h2 {
+        font-size: 1.25rem;
+        margin: 0;
+        text-align: left;
+    }
+
+    .tags {
+        gap: 5px;
+    }
+
+    .tag {
+        padding: 3px 7px;
+        font-size: 0.65rem;
+    }
+
+    .synopsis {
+        font-size: 0.85rem;
+        -webkit-line-clamp: 2; /* Limite à 2 lignes sur mobile */
+        line-clamp: 2;
+        max-height: 2.8em;
+    }
+
+    .bouton-visionner,
+    .bouton-visionnerh,
+    .btn-watch {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+        margin-top: 4px;
+        display: inline-block;
+        background: #7c3aed;
+        color: #fff;
+        border-radius: 6px;
+    }
+
+    /* --- NEWS --- */
+    .news {
+        padding: 12px;
+        gap: 16px;
+    }
+
+    .news-card {
+        width: 100%; /* Prend toute la largeur sur téléphone */
+        max-width: 400px;
+    }
+
+    .newsTitre {
+        padding: 16px;
+        font-size: 1rem;
+    }
+
+    /* --- PAGE TOP ANIME --- */
+    .topAnime {
+        margin: 10px 0;
+        padding: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .subtete {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .listeAnime {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .anime {
+        width: 47%; /* 2 affiches par ligne au lieu de 4 */
+    }
+
+    .anime img {
+        width: 90%;
+    }
+
+    /* Désactive le panneau fixe à droite sur mobile */
+    .detailAnime,
+    .detailAnimeHover {
+        position: static;
+        width: 100%;
+        margin: 10px 0;
+        left: auto;
+    }
+
+    /* --- FAQ & LICENCE --- */
+    .listeFAQ,
+    .licence {
+        position: static;
+        width: 90%;
+        height: auto;
+        margin: 15px auto;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    /* --- BAS DE PAGE --- */
+    .bottom-page ul {
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .bottom-page ul li {
+        float: none;
+        width: 100%;
+    }
+}

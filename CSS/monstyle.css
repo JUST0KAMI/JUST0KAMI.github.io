@@ -132,9 +132,9 @@ h1 {
     padding: 6px 12px;
     font-size: 0.75rem;
     font-weight: bold;
-    color: #fff;
-    background: rgba(255, 255, 255, 0.1);
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: rgb(241, 226, 253);                  
+    background: rgba(124, 58, 237, 0.25);        
+    border: 1px solid rgba(190, 132, 245, 0.5);
     border-radius: 6px;
 }
 

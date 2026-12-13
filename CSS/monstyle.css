@@ -144,6 +144,12 @@ h1 {
     
 }
 
+.newsTitre {
+    display: flex;
+    border: solid light green;
+
+}
+
 .newsAffiche {
     display: flex;
     border: solid orange;

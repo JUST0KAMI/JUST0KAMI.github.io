@@ -54,10 +54,8 @@ h1 {
 /* -------------------------------------------------------------------------- */
 
 .sortie_recente {
-    box-sizing: border-box;
     display: flex;
     justify-content: center;
-    width: 100%;
     padding: 16px 24px;
 }
 
@@ -71,7 +69,7 @@ h1 {
 
 .slides {
     display: flex;
-    width: 500%; /* 100% x 5 slides */
+    width: 500%;
     height: 100%;
     animation: defilement 16s infinite ease-in-out;
 }
@@ -83,9 +81,8 @@ h1 {
 .slide {
     display: grid;
     grid-template: 100% / 100%;
-    width: 20%; /* 100% / 5 slides */
+    width: 20%;
     height: 100%;
-    margin: 0;
     flex-shrink: 0;
 }
 
@@ -95,29 +92,20 @@ h1 {
     grid-area: 1 / 1;
     width: 100%;
     height: 100%;
-    min-width: 0;
-    min-height: 0;
 }
 
 .slide img {
     object-fit: cover;
     object-position: right center;
-    display: block;
 }
 
 .caption {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: flex-start;
     padding: 40px 56px;
     color: #fff;
-    background: linear-gradient(
-        to right,
-        rgba(11, 15, 25, 0.95) 0%,
-        rgba(11, 15, 25, 0.7) 40%,
-        rgba(11, 15, 25, 0) 80%
-    );
+    background: linear-gradient(to right, rgba(11, 15, 25, 0.95) 0%, rgba(11, 15, 25, 0) 80%);
     z-index: 1;
 }
 
@@ -127,13 +115,11 @@ h1 {
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
-    overflow-wrap: break-word;
 }
 
 .caption-content h2 {
     margin: 0;
-    font-family: system-ui, -apple-system, sans-serif;
-    color: #ffffff;
+    color: #fff;
 }
 
 .tags {
@@ -144,61 +130,39 @@ h1 {
 
 .tag {
     padding: 6px 12px;
-    font-family: system-ui, -apple-system, sans-serif;
-    color: #e2e8f0;
-    background-color: rgba(120, 19, 214, 0.08);
-    border: 1px solid rgba(47, 8, 70, 0.719);
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.25);
     border-radius: 6px;
-    backdrop-filter: blur(6px);
 }
 
 .synopsis {
     margin: 0;
-    font-family: system-ui, -apple-system, sans-serif;
     color: #cbd5e1;
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
+    overflow: hidden;
 }
 
 .btn-watch {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    margin-top: 4px;
     padding: 10px 20px;
-    font-family: system-ui, -apple-system, sans-serif;
-    color: #ffffff;
-    background-color: #7c3aed;
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    font-weight: bold;
+    color: #fff;
+    background: #7c3aed;
     border-radius: 8px;
-    text-decoration: none;
-    transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.btn-watch:hover {
-    background-color: #9333ea;
-    color: #ffffff;
-    transform: translateY(-2px);
 }
 
 @keyframes defilement {
-    0%, 18% {
-        transform: translateX(0);      
-    }
-    25%, 43% {
-        transform: translateX(-20%);   
-    }
-    50%, 68% {
-        transform: translateX(-40%);   
-    }
-    75%, 93% {
-        transform: translateX(-60%);   
-    }
-    100% {
-        transform: translateX(-80%);   
-    }
+    0%, 18%   { transform: translateX(0); }
+    25%, 43%  { transform: translateX(-20%); }
+    50%, 68%  { transform: translateX(-40%); }
+    75%, 93%  { transform: translateX(-60%); }
+    100%      { transform: translateX(-80%); }
 }
+
 
 /* -------------------------------------------------------------------------- */
 

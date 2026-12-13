@@ -374,15 +374,9 @@ h1 {
 
 
 
-.menu-toggle,
-.burger {
-    display: none;
-}
-
-
 @media screen and (max-width: 768px) {
 
-    /* --- EN-TÊTE & MENU DIRECT --- */
+    
     .menu {
         height: auto;
         padding: 14px 12px;
@@ -424,7 +418,7 @@ h1 {
         background-color: rgba(124, 58, 237, 0.45);
     }
 
-    /* --- SLIDER SORTIES RÉCENTES --- */
+    /* --------------------------------------- */
     .sortie_recente {
         padding: 12px;
     }
@@ -494,7 +488,7 @@ h1 {
         font-size: 0.95rem;
     }
 
-    /* --- PAGE TOP ANIME --- */
+    /* --------------------------------------- */
     .topAnime {
         margin: 10px 0;
         padding: 10px;
@@ -529,7 +523,7 @@ h1 {
         left: auto;
     }
 
-    /* --- FAQ & LICENCE --- */
+    /* --------------------------------------- */
     .listeFAQ,
     .licence {
         position: static;
@@ -540,7 +534,7 @@ h1 {
         box-sizing: border-box;
     }
 
-    /* --- BAS DE PAGE --- */
+    /* --------------------------------------- */
     .bottom-page ul {
         padding: 0;
         margin: 0;

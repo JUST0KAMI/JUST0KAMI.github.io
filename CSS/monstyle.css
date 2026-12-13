@@ -123,10 +123,28 @@ h1 {
 
 }
 
-.genre {
-    display: inline-flex;
-    border: solid red;
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;               
+  margin-top: 8px;
 }
+
+.tag {
+  padding: 6px 12px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #e2e8f0;
+  background-color: rgba(255, 255, 255, 0.08); /* Fond gris/blanc très léger */
+  border: 1px solid rgba(255, 255, 255, 0.2);  /* Fine bordure semi-transparente */
+  border-radius: 6px;
+  backdrop-filter: blur(6px);                  /* Floute légèrement l'image derrière */
+}
+
+
 
 
 @keyframes defilement {

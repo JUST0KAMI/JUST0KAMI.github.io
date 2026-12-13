@@ -4,10 +4,8 @@ html, body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background-color:rgb(27, 0, 53);
-    
+    background-color: rgb(27, 0, 53);
 }
-
 
 .menu {
     top: 0;
@@ -19,13 +17,13 @@ html, body {
 }
 
 .h1, h2, h3 {
-    color:#be84f5
+    color: #be84f5;
 }
-
 
 .sousMenu {
     font-size: 15px;
-}   
+}
+
 a {
     font-family: 'Courier New', Courier, monospace;
     text-decoration: none;
@@ -53,129 +51,173 @@ h1 {
     width: 25%;
 }
 
-
 /* -------------------------------------------------------------------------- */
 
 .sortie_recente {
-  display: flex;
-  justify-content: center;
-  width: 100%;
-  padding: 16px 24px;
-  box-sizing: border-box;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 16px 24px;
 }
 
 .slider {
-  width: 100%;
-  max-width: 960px;
-  overflow: hidden;
-  border-radius: 12px;
+    width: 100%;
+    max-width: 1400px;
+    height: clamp(340px, 32vw, 500px);
+    overflow: hidden;
+    border-radius: 16px;
 }
 
 .slides {
-  display: flex;
-  width: 500%; /* 100% x n slides */
-  height: 100%;
-  animation: defilement 12s infinite ease-in-out;
+    display: flex;
+    width: 500%; /* 100% x 5 slides */
+    height: 100%;
+    animation: defilement 16s infinite ease-in-out;
 }
 
 .slider:hover .slides {
-  animation-play-state: paused;
+    animation-play-state: paused;
 }
 
 .slide {
-  display: grid;
-  grid-template: 100% / 100%; 
-  width: 20%;                  /* 100% / n slides */
-  height: 100%;
-  margin: 0;
-  flex-shrink: 0;
+    display: grid;
+    grid-template: 100% / 100%;
+    width: 20%; /* 100% / 5 slides */
+    height: 100%;
+    margin: 0;
+    flex-shrink: 0;
 }
 
 .slide img,
 .caption {
-  box-sizing: border-box;
-  grid-area: 1 / 1;
-  width: 100%;
-  height: 100%;
-  min-width: 0;
-  min-height: 0;
+    box-sizing: border-box;
+    grid-area: 1 / 1;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
 }
 
 .slide img {
-  object-fit: cover;
-  object-position: right center;   
-  display: block;
+    object-fit: cover;
+    object-position: right center;
+    display: block;
 }
 
 .caption {
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;         
-  align-items: flex-start;
-  padding: 40px 56px;
-  color: #fff;
-  
-  background: linear-gradient(
-    to right,
-    rgba(11, 15, 25, 0.95) 0%,
-    rgba(11, 15, 25, 0.7) 40%,
-    rgba(11, 15, 25, 0) 80%
-  );
-  z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 56px;
+    color: #fff;
+    background: linear-gradient(
+        to right,
+        rgba(11, 15, 25, 0.95) 0%,
+        rgba(11, 15, 25, 0.7) 40%,
+        rgba(11, 15, 25, 0) 80%
+    );
+    z-index: 1;
 }
 
 .caption-content {
-  max-width: 50%;            /* Ne dépasse jamais la moitié de la slide */
-  overflow-wrap: break-word;
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    overflow-wrap: break-word;
+}
+
+.caption-content h2 {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: clamp(1.3rem, 2.2vw, 2rem);
+    color: #ffffff;
+    text-transform: uppercase;
 }
 
 .tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;               
-  margin-top: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
 .tag {
-  padding: 6px 12px;
-  font-family: system-ui, -apple-system, sans-serif;
-  color: #e2e8f0;
-  background-color: rgba(255, 255, 255, 0.08); 
-  border: 1px solid rgba(255, 255, 255, 0.2);  
-  border-radius: 6px;
-  backdrop-filter: blur(6px);                  
+    padding: 6px 12px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #e2e8f0;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    backdrop-filter: blur(6px);
 }
 
+.synopsis {
+    margin: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #cbd5e1;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
 
+.btn-watch {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 4px;
+    padding: 10px 20px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    background-color: #7c3aed;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
 
+.btn-watch:hover {
+    background-color: #9333ea;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
 
 @keyframes defilement {
-  0%, 18% {
-    transform: translateX(0);      
-  }
-  25%, 43% {
-    transform: translateX(-20%);   
-  }
-  50%, 68% {
-    transform: translateX(-40%);   
-  }
-  75%, 93% {
-    transform: translateX(-60%);   
-  }
-  100% {
-    transform: translateX(-80%);   
-  }
+    0%, 18% {
+        transform: translateX(0);      /* Image 1 */
+    }
+    25%, 43% {
+        transform: translateX(-20%);   /* Image 2 */
+    }
+    50%, 68% {
+        transform: translateX(-40%);   /* Image 3 */
+    }
+    75%, 93% {
+        transform: translateX(-60%);   /* Image 4 */
+    }
+    100% {
+        transform: translateX(-80%);   /* Image 5 (clone de l'image 1) */
+    }
 }
 
 /* -------------------------------------------------------------------------- */
-
 
 .news {
     display: inline-flex;
     justify-content: space-evenly;
     border: solid purple;
-    
 }
 
 .newsTitre {
@@ -194,6 +236,7 @@ h1 {
     width: 100%;
     height: auto;
 }
+
 .newsImg img {
     width: 100%;
     height: auto;
@@ -212,10 +255,10 @@ h1 {
     width: 50%;
     position: relative;
     list-style-type: none;
-    
 }
 
 /* -------------------------------------------------------------------------- */
+
 .topAnime {
     margin: 20px;
     padding: 20px;
@@ -254,8 +297,8 @@ h1 {
     overflow-wrap: anywhere;
     justify-content: center;
     width: 24%;
-    align-items:center;
-    gap:10px;
+    align-items: center;
+    gap: 10px;
 }
 
 .anime a {
@@ -264,10 +307,8 @@ h1 {
     color: rgb(164, 125, 224);
 }
 
-
 .anime img {
     display: flex;
-
     border-radius: 15px;
     width: 70%;
     object-fit: cover;
@@ -275,14 +316,11 @@ h1 {
     transition: transform 0.5s;
 }
 
-
-.anime  img:hover  {
+.anime img:hover {
     transform: scale(1.1);
     border: solid;
-    border-color:#be84f5;
+    border-color: #be84f5;
 }
-
-
 
 .detailAnime {
     position: fixed;
@@ -313,10 +351,9 @@ h1 {
 }
 
 .anime:hover + .detailAnimeHover {
-  opacity: 1;
-  visibility: visible;
+    opacity: 1;
+    visibility: visible;
 }
-
 
 .listeFAQ {
     position: absolute;
@@ -332,6 +369,7 @@ h1 {
     color: black;
     list-style-type: none;
 }
+
 .licence {
     background-color: blueviolet;
     position: absolute;
@@ -340,10 +378,9 @@ h1 {
     width: 50%;
     height: 80px;
 }
-.licence ul li{
-    
+
+.licence ul li {
     text-align: center;
     width: 100%;
     list-style-type: none;
-    
 }

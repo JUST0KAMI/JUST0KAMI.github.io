@@ -153,7 +153,6 @@ h1 {
     max-height: 4em;
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
     line-clamp: 3;
     overflow: hidden;
 }
@@ -472,7 +471,6 @@ h1 {
     .synopsis {
         font-size: 0.85rem;
         -webkit-line-clamp: 2;
-        line-clamp: 2;
         max-height: 2.8em;
     }
 

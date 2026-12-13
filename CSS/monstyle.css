@@ -66,7 +66,7 @@ h1 {
 .slider {
   width: 100%;
   max-width: 960px;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 9; /* Format paysage */
   overflow: hidden;
   border-radius: 12px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
@@ -74,49 +74,35 @@ h1 {
 
 .slides {
   display: flex;
-  width: 400%; /* 100% x 4 slides */
+  width: 400%; /* 100% x nombre d'images (ici 4 dont 1 clone pour la boucle) */
   height: 100%;
   animation: defilement 12s infinite ease-in-out;
 }
 
 .slider:hover .slides {
-  animation-play-state: paused;
+  animation-play-state: paused; /* Pause au survol */
 }
 
-.slide {
-  position: relative; /* Point de repère pour le texte */
-  width: 25%;         /* 100% / 4 slides */
+.slides img {
+  width: 25%; /* 100% / 4 images */
   height: 100%;
+  object-fit: cover; /* Remplit le cadre sans déformation */
   flex-shrink: 0;
 }
 
-.slide img {
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.caption {
-  position: absolute;
-  inset: 0; /* Couvre toute la slide */
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end; /* Texte placé en bas */
-  padding: 28px;
-  color: #fff;
-  
-}
-
-.caption h2 {
-  font-size: clamp(1.2rem, 2.5vw, 1.9rem);
-  margin-bottom: 6px;
-}
-
-.caption p {
-  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
-  opacity: 0.9;
+@keyframes defilement {
+  0%, 25% {
+    transform: translateX(0);
+  }
+  33%, 58% {
+    transform: translateX(-25%);
+  }
+  66%, 91% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(-75%);
+  }
 }
 
 @keyframes defilement {

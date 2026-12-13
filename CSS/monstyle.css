@@ -69,7 +69,6 @@ h1 {
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 12px;
-  box-shadow: 0 14px 24px -6px rgba(0, 0, 0, 0.6);
 }
 
 .slides {
@@ -86,7 +85,7 @@ h1 {
 .slide {
   display: grid;
   grid-template: 100% / 100%; /* Force la case à faire exactement 100% de la slide */
-  width: 25%;                  /* 100% / 4 slides */
+  width: 20%;                  /* 100% / 4 slides */
   height: 100%;
   margin: 0;
   flex-shrink: 0;
@@ -117,17 +116,20 @@ h1 {
 }
 
 @keyframes defilement {
-  0%, 25% {
-    transform: translateX(0);
+  0%, 18% {
+    transform: translateX(0);      /* Image 1 */
   }
-  33%, 58% {
-    transform: translateX(-25%);
+  25%, 43% {
+    transform: translateX(-20%);   /* Image 2 */
   }
-  66%, 91% {
-    transform: translateX(-50%);
+  50%, 68% {
+    transform: translateX(-40%);   /* Image 3 */
+  }
+  75%, 93% {
+    transform: translateX(-60%);   /* Image 4 */
   }
   100% {
-    transform: translateX(-75%);
+    transform: translateX(-80%);   /* Image 5 (clone de l'image 1) */
   }
 }
 

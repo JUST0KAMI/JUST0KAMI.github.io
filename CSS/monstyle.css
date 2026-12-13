@@ -221,7 +221,15 @@ h1 {
   flex-grow: 1;
 }
 
+.news-date {
+  padding: 12px 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.8rem;
+  color: #888888;
+  border-top: 1px solid #d99b26; /* Fine ligne dorée au-dessus de la date */
+}
 
+/* -------------------------------------------------------------------------- */
 
 .bottom-page {
     margin-top: auto;

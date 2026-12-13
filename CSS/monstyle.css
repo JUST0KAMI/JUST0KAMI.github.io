@@ -65,8 +65,7 @@ h1 {
     display: flex;
     flex-direction: column;
     width: 10%;
-    border: solid black;
-    height: auto;    
+    border: solid black;  
     
 
 }   

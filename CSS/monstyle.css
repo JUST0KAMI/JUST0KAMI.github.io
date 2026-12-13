@@ -107,29 +107,29 @@ h1 {
 }
 
 @keyframes defiler {
-  0%, 10% {
+  0%, 9% {
     transform: translateX(0%);
   }
-  15%, 25% {
+  11%, 19% {
     transform: translateX(-100%);
   }
-  30%, 40% {
+  21%, 29% {
     transform: translateX(-200%);
   }
   
-  45%, 55% {
+  31%, 39% {
     transform: translate(-300%);
   }
 
-  60%, 70% {
+  41%, 49% {
     transform: translate(-400%);
   }
 
-  75%, 85% {
+  51%, 59% {
     transform: translate(-500%);
   }
 
-  90%, 95% {
+  61%, 69% {
     transform: translate(-600%);
   }
 

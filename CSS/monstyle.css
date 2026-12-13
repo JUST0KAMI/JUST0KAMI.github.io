@@ -4,6 +4,7 @@ html, body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background-color:rgb(27, 0, 53);
     
 }
 
@@ -13,21 +14,29 @@ html, body {
     right: 0;
     width: 100%;
     height: 100px;
-    background-color: rgb(44, 99, 148);
+    background-color: rgb(25, 0, 49);
     text-align: center;
+}
+
+.h1, h2, h3 {
+    color:#be84f5
 }
 
 
 .sousMenu {
     font-size: 15px;
 }   
-
 a {
+    font-family: 'Courier New', Courier, monospace;
     text-decoration: none;
-    color: black;
+    color: rgb(241, 226, 253);
 }
 
-.boutonMenu a:hover {
+a:hover {
+    color: rgb(196, 148, 252);
+}
+
+.boutonMenu:hover {
     color: white;
 }
 

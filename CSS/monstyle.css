@@ -60,7 +60,8 @@ h1 {
   display: flex;
   justify-content: center;
   width: 100%;
-  height: 10%;
+  padding: 16px 24px;
+  box-sizing: border-box;
 }
 
 .slider {
@@ -111,7 +112,12 @@ h1 {
   justify-content: flex-end;
   padding: 28px;
   color: #fff;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.75) 0%, transparent 55%);
+  background: linear-gradient(
+    to right,
+    rgba(11, 15, 25, 0.95) 0%,
+    rgba(11, 15, 25, 0.7) 40%,
+    rgba(11, 15, 25, 0) 80%
+  );
   z-index: 1;
 }
 

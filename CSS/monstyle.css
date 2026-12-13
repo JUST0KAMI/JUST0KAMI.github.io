@@ -75,7 +75,7 @@ h1 {
   display: flex;
   width: 500%;
   height: 100%;
-  animation: defiler 12s infinite ease-in-out;
+  animation: defiler 20s infinite ease-in-out;
 }
 
 .slides img {

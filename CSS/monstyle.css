@@ -61,8 +61,8 @@ h1 {
 
 .slider {
     width: 100%;
-    max-width: 1000px;                 /* Était à 1400px : réduit la largeur */
-    height: clamp(260px, 25vw, 380px); /* Était à (340px, 32vw, 500px) : réduit la hauteur */
+    max-width: 1000px;                 
+    height: clamp(260px, 25vw, 380px); 
     overflow: hidden;
     border-radius: 16px;
 }
@@ -217,7 +217,7 @@ h1 {
   font-size: 1.05rem;
   font-weight: 400;
   line-height: 1.45;
-  color: #d99b26; /* Couleur dorée/ocre de votre modèle */
+  color: #be84f5;
   flex-grow: 1;
 }
 
@@ -225,8 +225,8 @@ h1 {
   padding: 12px 20px;
   font-family: system-ui, -apple-system, sans-serif;
   font-size: 0.8rem;
-  color: #888888;
-  border-top: 1px solid #d99b26; /* Fine ligne dorée au-dessus de la date */
+  color: rgba(241, 226, 253, 0.7); 
+  border-top: 1px solid rgba(190, 132, 245, 0.4); 
 }
 
 /* -------------------------------------------------------------------------- */

@@ -155,12 +155,18 @@ h1 {
     
 }
 
-.imageNews {
+.newsAffiche {
     display: flex;
+    border: solid pink;
+}
+
+.newsImg {
+    display: flex;
+    border: solid orange;
     width: 200%;
     height: auto;
 }
-.imageNews img {
+.newsImg img {
     flex-shrink: 0;
     width: 3%;
     height: auto;

@@ -165,7 +165,6 @@ h1 {
     display: -webkit-box;
     -webkit-line-clamp: 3;
     -webkit-box-orient: vertical;
-    overflow: hidden;
 }
 
 .btn-watch {
@@ -191,19 +190,19 @@ h1 {
 
 @keyframes defilement {
     0%, 18% {
-        transform: translateX(0);      /* Image 1 */
+        transform: translateX(0);      
     }
     25%, 43% {
-        transform: translateX(-20%);   /* Image 2 */
+        transform: translateX(-20%);   
     }
     50%, 68% {
-        transform: translateX(-40%);   /* Image 3 */
+        transform: translateX(-40%);   
     }
     75%, 93% {
-        transform: translateX(-60%);   /* Image 4 */
+        transform: translateX(-60%);   
     }
     100% {
-        transform: translateX(-80%);   /* Image 5 (clone de l'image 1) */
+        transform: translateX(-80%);   
     }
 }
 

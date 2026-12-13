@@ -373,63 +373,72 @@ h1 {
 }
 
 
-/* -------------------------------------------------------------------------- */
-/* À laisser en dehors du @media pour cacher le bouton 3 barres sur ordinateur */
+
 .menu-toggle,
 .burger {
     display: none;
 }
 
+
 @media screen and (max-width: 768px) {
 
+    /* --- EN-TÊTE & MENU BURGER --- */
     .menu {
+        position: relative;
         height: auto;
-        padding: 12px 15px;
+        padding: 14px 20px;
         display: flex;
-        flex-wrap: wrap;
-        justify-content: space-between;
         align-items: center;
-    } 
+        gap: 16px;
+        box-sizing: border-box;
+        z-index: 1000;
+    }
 
     .menu h1 {
         margin: 0;
         font-size: 22px;
+        text-align: left;
     }
 
-    /* Dessin des 3 barres sur mobile */
+    /* Dessin des 3 barres */
     .burger {
         display: flex;
         flex-direction: column;
         justify-content: space-between;
-        width: 28px;
-        height: 20px;
+        width: 26px;
+        height: 18px;
         cursor: pointer;
     }
 
     .burger span {
         display: block;
-        height: 3px;
+        height: 2.5px;
         width: 100%;
-        background-color: #ffffff;
-        border-radius: 3px;
+        background-color: rgb(241, 226, 253);
+        border-radius: 2px;
         transition: 0.3s ease;
     }
 
-    /* Masque le menu par défaut sur mobile */
+    /* Panneau déroulant en superposition (comme sur l'image) */
     .sousMenu {
         display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
         width: 100%;
-        margin-top: 12px;
+        background-color: rgba(17, 0, 39, 0.96);
+        backdrop-filter: blur(6px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
     }
 
-    /* Affiche les boutons quand on appuie sur les 3 barres */
+    /* Ouverture au clic sur les 3 barres */
     .menu-toggle:checked ~ .sousMenu {
         display: block;
     }
 
-    /* Animation des 3 barres en croix (X) quand ouvert */
+    /* Animation des 3 barres en croix (X) */
     .menu-toggle:checked ~ .burger span:nth-child(1) {
-        transform: translateY(8.5px) rotate(45deg);
+        transform: translateY(7.75px) rotate(45deg);
     }
 
     .menu-toggle:checked ~ .burger span:nth-child(2) {
@@ -437,35 +446,41 @@ h1 {
     }
 
     .menu-toggle:checked ~ .burger span:nth-child(3) {
-        transform: translateY(-8.5px) rotate(-45deg);
+        transform: translateY(-7.75px) rotate(-45deg);
     }
 
     .sousMenu ul {
         display: flex;
         flex-direction: column;
-        align-items: center;
         padding: 0;
         margin: 0;
-        gap: 10px;
     }
 
     .boutonMenu {
-        width: 100%;
         display: block;
-        text-align: center;
+        width: 100%;
+        border-bottom: 1px solid rgba(190, 132, 245, 0.18);
+        text-align: left;
     }
 
     .boutonMenu a {
         display: block;
-        width: 100%;
+        padding: 16px 24px;
+        font-size: 16px;
+        font-weight: bold;
     }
 
+    .boutonMenu a:hover {
+        background-color: rgba(124, 58, 237, 0.25);
+    }
+
+    /* --- SLIDER SORTIES RÉCENTES --- */
     .sortie_recente {
-        padding: 10px 12px;
+        padding: 12px;
     }
 
     .slider {
-        height: 430px; 
+        height: 430px;
         border-radius: 12px;
     }
 
@@ -474,7 +489,7 @@ h1 {
     }
 
     .caption {
-        justify-content: flex-end; 
+        justify-content: flex-end;
         padding: 16px;
         background: linear-gradient(to top, rgba(11, 15, 25, 0.98) 25%, rgba(11, 15, 25, 0.45) 75%, rgba(11, 15, 25, 0.1) 100%);
     }
@@ -502,21 +517,15 @@ h1 {
 
     .synopsis {
         font-size: 0.85rem;
-        -webkit-line-clamp: 2; 
+        -webkit-line-clamp: 2;
         line-clamp: 2;
         max-height: 2.8em;
     }
 
-    .bouton-visionner,
-    .bouton-visionnerh,
-    .boutn-watch {
+    .bouton-visionner {
         padding: 8px 14px;
         font-size: 0.85rem;
         margin-top: 4px;
-        display: inline-block;
-        background: #7c3aed;
-        color: #fff;
-        border-radius: 6px;
     }
 
     /* --- NEWS --- */
@@ -532,7 +541,7 @@ h1 {
 
     .newsTitre {
         padding: 16px;
-        font-size: 1rem;
+        font-size: 0.95rem;
     }
 
     /* --- PAGE TOP ANIME --- */

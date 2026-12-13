@@ -91,10 +91,10 @@ h1 {
 
 @keyframes defiler {
   0%, 20%   { transform: translateX(0%); }
-  25%, 45%  { transform: translateX(-20%); }
-  50%, 70%  { transform: translateX(-40%); }
-  75%, 95%  { transform: translateX(-60%); }
-  100%      { transform: translateX(-80%); }
+  25%, 45%  { transform: translateX(-25%); }
+  50%, 70%  { transform: translateX(-50%); }
+  75%, 95%  { transform: translateX(-75%); }
+  100%      { transform: translateX(-100%); }
 }
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------
 .news {

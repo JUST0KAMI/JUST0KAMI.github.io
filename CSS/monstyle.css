@@ -57,6 +57,7 @@ h1 {
 .sortie_recente {
     display: flex;
     border: solid black;
+    justify-content: center;
     place-items: center;
     width: 100%;
     height: 10%;    

@@ -1,8 +1,17 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
 
 html, body {
-    font-size: 100%;
-    margin: 0;
+    width: 100%;
     min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-size: 100%;
     display: flex;
     flex-direction: column;
     background-color: rgb(27, 0, 53);
@@ -138,7 +147,7 @@ a:hover {
 
 .tag {
     padding: 6px 12px;
-    font-size: 0.75rem;
+    font-size: 12px; /* 0.75rem */
     font-weight: bold;
     color: rgb(241, 226, 253);
     background: rgba(124, 58, 237, 0.25);
@@ -179,8 +188,7 @@ a:hover {
     justify-content: center;
     gap: 24px;
     padding: 20px;
-    width: 100%;       
-    
+    width: 100%;
 }
 
 .news h1,
@@ -190,7 +198,6 @@ a:hover {
     color: #be84f5;
     margin: 0 0 16px 0;
 }
-
 
 .news-card {
     width: 280px;
@@ -232,13 +239,12 @@ a:hover {
     margin: 0;
     padding: 24px 20px;
     font-family: system-ui, -apple-system, sans-serif;
-    font-size: 1rem;
+    font-size: 16px; /* 1rem */
     font-weight: 500;
     line-height: 1.45;
     color: #be84f5;
     flex-grow: 1;
 }
-
 
 .bottom-page {
     margin-top: auto;
@@ -260,19 +266,14 @@ a:hover {
     list-style-type: none;
 }
 
-
 .topAnime {
-    margin: 20px;
+    margin: 20px auto;
     padding: 20px;
-    top: 120px;
-    left: 10%;
     width: 90%;
-    height: 75%;
+    max-width: 1200px;
 }
 
 .entete {
-    top: 5%;
-    height: 5%;
     text-align: center;
 }
 
@@ -287,8 +288,6 @@ a:hover {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
-    top: 15%;
-    left: 2%;
     width: 100%;
 }
 
@@ -331,29 +330,37 @@ a:hover {
     display: none;
 }
 
-
 .listeFAQ {
-    position: absolute;
-    top: 130px;
+    margin: 20px auto;
+    padding: 20px;
     background-color: brown;
-    left: 20px;
     width: 80%;
-    height: 72%;
+    max-width: 900px;
+    border-radius: 8px;
+}
+
+.listeFAQ ul {
+    margin: 0;
+    padding: 0;
 }
 
 .listeFAQ ul li {
-    position: relative;
     color: black;
     list-style-type: none;
 }
 
 .licence {
+    margin: 20px auto;
+    padding: 20px;
     background-color: blueviolet;
-    position: absolute;
-    top: 100px;
-    left: 25%;
     width: 50%;
-    height: 80px;
+    max-width: 700px;
+    border-radius: 8px;
+}
+
+.licence ul {
+    margin: 0;
+    padding: 0;
 }
 
 .licence ul li {
@@ -362,16 +369,10 @@ a:hover {
     list-style-type: none;
 }
 
-
-
-
 @media screen and (max-width: 768px) {
-
-    
     .menu {
         height: auto;
         padding: 14px 12px;
-        box-sizing: border-box;
     }
 
     .menu h1 {
@@ -409,7 +410,6 @@ a:hover {
         background-color: rgba(124, 58, 237, 0.45);
     }
 
-    /* --------------------------------------- */
     .sortie_recente {
         padding: 12px;
     }
@@ -436,7 +436,7 @@ a:hover {
 
     .caption-content h1,
     .caption-content h2 {
-        font-size: 1.25rem;
+        font-size: 20px; /* 1.25rem */
         margin: 0;
         text-align: left;
     }
@@ -447,22 +447,21 @@ a:hover {
 
     .tag {
         padding: 3px 7px;
-        font-size: 0.65rem;
+        font-size: 10.4px; /* 0.65rem */
     }
 
     .synopsis {
-        font-size: 0.85rem;
+        font-size: 13.6px; /* 0.85rem */
         -webkit-line-clamp: 2;
         max-height: 2.8em;
     }
 
     .bouton-visionner {
         padding: 8px 14px;
-        font-size: 0.85rem;
+        font-size: 13.6px; /* 0.85rem */
         margin-top: 4px;
     }
 
-    /* --------------------------------------- */
     .news {
         padding: 12px;
         gap: 16px;
@@ -475,15 +474,13 @@ a:hover {
 
     .newsTitre {
         padding: 16px;
-        font-size: 1rem;
+        font-size: 16px; /* 1rem */
     }
 
-    /* --------------------------------------- */
     .topAnime {
         margin: 10px 0;
         padding: 10px;
         width: 100%;
-        box-sizing: border-box;
     }
 
     .subtete {
@@ -492,50 +489,21 @@ a:hover {
     }
 
     .listeAnime {
-        width: 100%;
-        justify-content: space-between;
-        gap: 12px;
+        justify-content: center;
     }
 
     .anime {
-        width: 47%;
+        width: 45%;
     }
 
-    .anime img {
-        width: 90%;
-    }
-
-    .detailAnime,
-    .detailAnimeHover {
-        position: static;
-        width: 100%;
-        margin: 10px 0;
-        left: auto;
-    }
-
-    /* --------------------------------------- */
     .listeFAQ,
     .licence {
-        position: static;
-        width: 90%;
-        height: auto;
+        width: 92%;
         margin: 15px auto;
-        padding: 15px;
-        box-sizing: border-box;
     }
 
-    /* --------------------------------------- */
     .bottom-page ul {
-        padding: 0;
-        margin: 0;
-        display: flex;
         flex-direction: column;
         gap: 10px;
     }
-
-    .bottom-page ul li {
-        float: none;
-        width: 100%;
-    }
 }
-

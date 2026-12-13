@@ -73,7 +73,7 @@ h1 {
 
 .slides {
   display: flex;
-  width: 500%; /* 100% x 4 slides */
+  width: 500%; /* 100% x n slides */
   height: 100%;
   animation: defilement 12s infinite ease-in-out;
 }
@@ -84,8 +84,8 @@ h1 {
 
 .slide {
   display: grid;
-  grid-template: 100% / 100%; /* Force la case à faire exactement 100% de la slide */
-  width: 20%;                  /* 100% / 4 slides */
+  grid-template: 100% / 100%; 
+  width: 20%;                  /* 100% / n slides */
   height: 100%;
   margin: 0;
   flex-shrink: 0;
@@ -103,7 +103,7 @@ h1 {
 
 .slide img {
   object-fit: cover;
-  object-position: right center;   /* Garde le personnage visible sur la droite */
+  object-position: right center;   
   display: block;
 }
 
@@ -111,11 +111,11 @@ h1 {
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  justify-content: center;         /* Centre le bloc texte verticalement à gauche */
+  justify-content: center;         
   align-items: flex-start;
   padding: 40px 56px;
   color: #fff;
-  /* Dégradé sombre à gauche (pour lire le texte) -> transparent à droite (pour voir l'image) */
+  
   background: linear-gradient(
     to right,
     rgba(11, 15, 25, 0.95) 0%,
@@ -149,19 +149,19 @@ h1 {
 
 @keyframes defilement {
   0%, 18% {
-    transform: translateX(0);      /* Image 1 */
+    transform: translateX(0);      
   }
   25%, 43% {
-    transform: translateX(-20%);   /* Image 2 */
+    transform: translateX(-20%);   
   }
   50%, 68% {
-    transform: translateX(-40%);   /* Image 3 */
+    transform: translateX(-40%);   
   }
   75%, 93% {
-    transform: translateX(-60%);   /* Image 4 */
+    transform: translateX(-60%);   
   }
   100% {
-    transform: translateX(-80%);   /* Image 5 (clone de l'image 1) */
+    transform: translateX(-80%);   
   }
 }
 

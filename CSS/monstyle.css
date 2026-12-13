@@ -382,96 +382,46 @@ h1 {
 
 @media screen and (max-width: 768px) {
 
-    /* --- EN-TÊTE & MENU BURGER --- */
+    /* --- EN-TÊTE & MENU DIRECT --- */
     .menu {
-        position: relative;
         height: auto;
-        padding: 14px 20px;
-        display: flex;
-        align-items: center;
-        gap: 16px;
+        padding: 14px 12px;
         box-sizing: border-box;
-        z-index: 1000;
     }
 
     .menu h1 {
-        margin: 0;
+        margin: 0 0 12px 0;
         font-size: 22px;
-        text-align: left;
-    }
-
-    /* Dessin des 3 barres */
-    .burger {
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        width: 26px;
-        height: 18px;
-        cursor: pointer;
-    }
-
-    .burger span {
-        display: block;
-        height: 2.5px;
-        width: 100%;
-        background-color: rgb(241, 226, 253);
-        border-radius: 2px;
-        transition: 0.3s ease;
-    }
-
-    /* Panneau déroulant en superposition (comme sur l'image) */
-    .sousMenu {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background-color: rgba(17, 0, 39, 0.96);
-        backdrop-filter: blur(6px);
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
-    }
-
-    /* Ouverture au clic sur les 3 barres */
-    .menu-toggle:checked ~ .sousMenu {
-        display: block;
-    }
-
-    /* Animation des 3 barres en croix (X) */
-    .menu-toggle:checked ~ .burger span:nth-child(1) {
-        transform: translateY(7.75px) rotate(45deg);
-    }
-
-    .menu-toggle:checked ~ .burger span:nth-child(2) {
-        opacity: 0;
-    }
-
-    .menu-toggle:checked ~ .burger span:nth-child(3) {
-        transform: translateY(-7.75px) rotate(-45deg);
+        text-align: center;
     }
 
     .sousMenu ul {
         display: flex;
         flex-direction: column;
+        align-items: center;
         padding: 0;
         margin: 0;
+        gap: 8px;
     }
 
     .boutonMenu {
-        display: block;
         width: 100%;
-        border-bottom: 1px solid rgba(190, 132, 245, 0.18);
-        text-align: left;
+        display: block;
+        text-align: center;
     }
 
     .boutonMenu a {
         display: block;
-        padding: 16px 24px;
-        font-size: 16px;
+        padding: 10px;
+        background-color: rgba(124, 58, 237, 0.2);
+        border: 1px solid rgba(190, 132, 245, 0.35);
+        border-radius: 8px;
+        font-size: 15px;
         font-weight: bold;
     }
 
     .boutonMenu a:hover {
-        background-color: rgba(124, 58, 237, 0.25);
+        background-color: rgba(124, 58, 237, 0.45);
     }
 
     /* --- SLIDER SORTIES RÉCENTES --- */

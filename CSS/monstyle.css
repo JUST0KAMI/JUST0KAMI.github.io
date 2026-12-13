@@ -107,11 +107,14 @@ h1 {
 }
 
 .caption {
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  padding: 28px;
+  justify-content: center;         /* Centre le bloc texte verticalement à gauche */
+  align-items: flex-start;
+  padding: 40px 56px;
   color: #fff;
+  /* Dégradé sombre à gauche (pour lire le texte) -> transparent à droite (pour voir l'image) */
   background: linear-gradient(
     to right,
     rgba(11, 15, 25, 0.95) 0%,

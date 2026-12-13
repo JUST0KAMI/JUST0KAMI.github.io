@@ -155,7 +155,7 @@ h1 {
 .newsImg {
     display: flex;
     border: solid orange;
-    width: 200%;
+    width: 100%;
     height: auto;
 }
 .newsImg img {

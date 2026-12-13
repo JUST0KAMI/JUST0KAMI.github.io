@@ -55,17 +55,18 @@ h1 {
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 .sortie_recente {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  padding: 20px 0; /* Remplace height: 10% qui bloque la hauteur */
-}
+    display: flex;
+    border: solid black;
+    justify-content: center;
+    width: 100%;
+    height: 10%;    
+    
+}   
 
 .slider {
   width: 100%;
   max-width: 960px;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 9; /* Format paysage */
   overflow: hidden;
   border-radius: 12px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
@@ -73,50 +74,23 @@ h1 {
 
 .slides {
   display: flex;
-  width: 400%; /* 100% x 4 slides */
+  width: 400%; /* 100% x nombre d'images (ici 4 dont 1 clone pour la boucle) */
   height: 100%;
   animation: defilement 12s infinite ease-in-out;
 }
 
 .slider:hover .slides {
-  animation-play-state: paused;
+  animation-play-state: paused; /* Pause au survol */
 }
 
-.slide {
-  position: relative;
-  width: 25%;   /* <-- LIGNE QUI MANQUAIT (100% / 4 slides) */
+.slides img {
+  width: 25%; /* 100% / 4 images */
   height: 100%;
-  margin: 0;    /* <-- SUPPRIME LA MARGE PAR DÉFAUT DE <figure> */
+  object-fit: cover; /* Remplit le cadre sans déformation */
   flex-shrink: 0;
 }
 
-.slide img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
 
-.caption {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 28px;
-  color: #fff;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.75) 0%, transparent 55%);
-}
-
-.caption h1 {
-  font-size: clamp(1.2rem, 2.5vw, 1.9rem);
-  margin-bottom: 6px;
-}
-
-.caption p {
-  font-size: clamp(0.9rem, 1.5vw, 1.1rem);
-  opacity: 0.9;
-}
 
 @keyframes defilement {
   0%, 25% {
@@ -132,7 +106,8 @@ h1 {
     transform: translateX(-75%);
   }
 }
----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
 .news {
     display: inline-flex;
     justify-content: space-evenly;
@@ -164,6 +139,8 @@ h1 {
 .bottom-page {
     display: flex;
     background-color: #11002798;
+    bottom: 0;
+    left: 0;
     width: 100%;
     text-align: center;
 }

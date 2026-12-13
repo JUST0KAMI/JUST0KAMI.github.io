@@ -149,6 +149,8 @@ h1 {
 }
 
 .news {
+    display: inline-flex;
+    justify-content: space-evenly;
     border: solid purple;
     
 }

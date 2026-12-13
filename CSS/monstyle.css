@@ -373,21 +373,71 @@ h1 {
 }
 
 
-/* ==========================================================================
-   VERSION MOBILE & TABLETTE (écrans de moins de 768px)
-   ========================================================================== */
+/* -------------------------------------------------------------------------- */
+/* À laisser en dehors du @media pour cacher le bouton 3 barres sur ordinateur */
+.menu-toggle,
+.burger {
+    display: none;
+}
 
 @media screen and (max-width: 768px) {
 
-    /* --- MENU --- */
     .menu {
         height: auto;
-        padding: 12px 10px;
+        padding: 12px 15px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
     }
 
     .menu h1 {
-        margin: 0 0 10px 0;
+        margin: 0;
         font-size: 22px;
+    }
+
+    /* Dessin des 3 barres sur mobile */
+    .burger {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 28px;
+        height: 20px;
+        cursor: pointer;
+    }
+
+    .burger span {
+        display: block;
+        height: 3px;
+        width: 100%;
+        background-color: #ffffff;
+        border-radius: 3px;
+        transition: 0.3s ease;
+    }
+
+    /* Masque le menu par défaut sur mobile */
+    .sousMenu {
+        display: none;
+        width: 100%;
+        margin-top: 12px;
+    }
+
+    /* Affiche les boutons quand on appuie sur les 3 barres */
+    .menu-toggle:checked ~ .sousMenu {
+        display: block;
+    }
+
+    /* Animation des 3 barres en croix (X) quand ouvert */
+    .menu-toggle:checked ~ .burger span:nth-child(1) {
+        transform: translateY(8.5px) rotate(45deg);
+    }
+
+    .menu-toggle:checked ~ .burger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle:checked ~ .burger span:nth-child(3) {
+        transform: translateY(-8.5px) rotate(-45deg);
     }
 
     .sousMenu ul {
@@ -405,13 +455,17 @@ h1 {
         text-align: center;
     }
 
-    /* --- SLIDER --- */
+    .boutonMenu a {
+        display: block;
+        width: 100%;
+    }
+
     .sortie_recente {
         padding: 10px 12px;
     }
 
     .slider {
-        height: 430px; /* Plus haut sur mobile pour laisser la place au texte */
+        height: 430px; 
         border-radius: 12px;
     }
 
@@ -420,9 +474,8 @@ h1 {
     }
 
     .caption {
-        justify-content: flex-end; /* Texte placé en bas de l'image */
+        justify-content: flex-end; 
         padding: 16px;
-        /* Dégradé du bas vers le haut pour lire le texte sur l'image */
         background: linear-gradient(to top, rgba(11, 15, 25, 0.98) 25%, rgba(11, 15, 25, 0.45) 75%, rgba(11, 15, 25, 0.1) 100%);
     }
 
@@ -449,14 +502,14 @@ h1 {
 
     .synopsis {
         font-size: 0.85rem;
-        -webkit-line-clamp: 2; /* Limite à 2 lignes sur mobile */
+        -webkit-line-clamp: 2; 
         line-clamp: 2;
         max-height: 2.8em;
     }
 
     .bouton-visionner,
     .bouton-visionnerh,
-    .btn-watch {
+    .boutn-watch {
         padding: 8px 14px;
         font-size: 0.85rem;
         margin-top: 4px;
@@ -473,7 +526,7 @@ h1 {
     }
 
     .news-card {
-        width: 100%; /* Prend toute la largeur sur téléphone */
+        width: 100%;
         max-width: 400px;
     }
 
@@ -502,14 +555,13 @@ h1 {
     }
 
     .anime {
-        width: 47%; /* 2 affiches par ligne au lieu de 4 */
+        width: 47%;
     }
 
     .anime img {
         width: 90%;
     }
 
-    /* Désactive le panneau fixe à droite sur mobile */
     .detailAnime,
     .detailAnimeHover {
         position: static;

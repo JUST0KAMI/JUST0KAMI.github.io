@@ -76,66 +76,38 @@ h1 {
     left: 200px;
 }
 
-.vitrine {
-    border: solid red;
-    display: flex;
-    aspect-ratio: 16/9;
-    overflow: hidden;
-    margin: 20px;
-    top: 120px;
-    
-    
-}
-
 .slider {
-
-    display: flex;
-    border: solid cyan;
-    border-radius: 10%;
-    animation: defiler 20s infinite ease-in-out;
-    width: 100%;
-    height: auto;
+  width: 100%;
+  max-width: 960px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 12px;
 }
 
-.slider img {
-    flex-shrink: 0;
-    border: solid green;
-    border-radius: 10%;
-    width: 100%;
-    height: auto;
-    object-fit: cover;
+.slides {
+  display: flex;
+  width: 400%;
+  height: 100%;
+  animation: defiler 12s infinite ease-in-out;
+}
+
+.slides img {
+  width: 25%;
+  height: 100%;
+  object-fit: cover; 
+  flex-shrink: 0;
+}
+
+.slider:hover .slides {
+  animation-play-state: paused;
 }
 
 @keyframes defiler {
-  0%, 9% {
-    transform: translateX(0%);
-  }
-  11%, 19% {
-    transform: translateX(-100%);
-  }
-  21%, 29% {
-    transform: translateX(-200%);
-  }
-  
-  31%, 39% {
-    transform: translate(-300%);
-  }
-
-  41%, 49% {
-    transform: translate(-400%);
-  }
-
-  51%, 59% {
-    transform: translate(-500%);
-  }
-
-  61%, 69% {
-    transform: translate(-600%);
-  }
-
-  100% {
-    transform: translateX(-700%);
-  }
+  0%, 20%   { transform: translateX(0%); }
+  25%, 45%  { transform: translateX(-25%); }
+  50%, 70%  { transform: translateX(-50%); }
+  75%, 95%  { transform: translateX(-75%); }
+  100%      { transform: translateX(0%); }
 }
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------
 .news {

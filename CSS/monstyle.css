@@ -66,41 +66,44 @@ h1 {
 .slider {
   width: 100%;
   max-width: 960px;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 9; /* Format paysage */
   overflow: hidden;
   border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
 }
 
 .slides {
   display: flex;
-  width: 100%;
+  width: 400%; /* 100% x nombre d'images (ici 4 dont 1 clone pour la boucle) */
   height: 100%;
-  animation: defiler 20s infinite ease-in-out;
-}
-
-.slides img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover; 
-  flex-shrink: 0;
+  animation: defilement 12s infinite ease-in-out;
 }
 
 .slider:hover .slides {
-  animation-play-state: paused;
+  animation-play-state: paused; /* Pause au survol */
 }
 
-@keyframes defilement-10 {
-  0%, 8%    { transform: translateX(0%); }      /* Image 1 */
-  10%, 18%  { transform: translateX(-100%); }   /* Image 2 */
-  20%, 28%  { transform: translateX(-200%); }   /* Image 3 */
-  30%, 38%  { transform: translateX(-300%); }   /* Image 4 */
-  40%, 48%  { transform: translateX(-400%); }   /* Image 5 */
-  50%, 58%  { transform: translateX(-500%); }   /* Image 6 */
-  60%, 68%  { transform: translateX(-600%); }   /* Image 7 */
-  70%, 78%  { transform: translateX(-700%); }   /* Image 8 */
-  80%, 88%  { transform: translateX(-800%); }   /* Image 9 */
-  90%, 98%  { transform: translateX(-900%); }   /* Image 10 */
-  100%      { transform: translateX(-1000%); }  /* Clone Image 1 -> boucle invisible */
+.slides img {
+  width: 25%; /* 100% / 4 images */
+  height: 100%;
+  object-fit: cover; /* Remplit le cadre sans déformation */
+  flex-shrink: 0;
+}
+
+@keyframes defilement {
+  0%, 25% {
+    transform: translateX(0);
+  }
+  33%, 58% {
+    transform: translateX(-25%);
+  }
+  66%, 91% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(-75%);
+  }
+}
 }
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------
 .news {

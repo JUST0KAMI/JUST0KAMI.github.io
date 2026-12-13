@@ -137,10 +137,23 @@ h1 {
 
 .news {
     display: inline-flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
     border: solid purple;
     width: 100%;
     
+}
+
+.newsAffiche {
+    display: flex;
+    border: solid orange;
+
+}
+
+.newsImg {
+    display: flex;
+    border: solid cyan;
+    
+
 }
 .bottom-page {
     margin-top: auto;

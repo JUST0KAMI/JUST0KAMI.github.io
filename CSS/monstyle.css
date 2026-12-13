@@ -103,6 +103,7 @@ h1 {
 
 .slide img {
   object-fit: cover;
+  object-position: right center;   /* Garde le personnage visible sur la droite */
   display: block;
 }
 

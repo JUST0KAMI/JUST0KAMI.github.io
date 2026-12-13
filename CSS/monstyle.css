@@ -116,6 +116,13 @@ h1 {
   z-index: 1;
 }
 
+.caption h1 {
+    display: flex;
+    justify-content: flex-start;
+    font-size: inherit;
+    
+}
+
 
 @keyframes defilement {
   0%, 18% {

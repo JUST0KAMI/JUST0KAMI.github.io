@@ -86,7 +86,7 @@ h1 {
 
 .slides {
   display: flex;
-  width: 100%;
+  width: 400%;
   height: 100%;
   animation: defiler 12s infinite ease-in-out;
 }

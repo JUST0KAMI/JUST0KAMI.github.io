@@ -66,7 +66,6 @@ h1 {
 .slider {
   width: 100%;
   max-width: 960px;
-  aspect-ratio: 16 / 9;
   overflow: hidden;
   border-radius: 12px;
 }
@@ -114,6 +113,10 @@ h1 {
   color: #fff;
   background: linear-gradient(to top, rgba(0, 0, 0, 0.75) 0%, transparent 55%);
   z-index: 1;
+}
+
+.caption h1 {
+
 }
 
 @keyframes defilement {

@@ -178,7 +178,7 @@ h1 {
 
 .news-card {
     width: 280px;
-    background-color: rgb(38, 8, 68);
+    background-color: rgb(255, 255, 255);
     border: 1px solid rgba(190, 132, 245, 0.25);
     border-radius: 8px;
     overflow: hidden;
@@ -223,13 +223,6 @@ h1 {
     flex-grow: 1;
 }
 
-.news-date {
-    padding: 12px 20px;
-    font-family: system-ui, -apple-system, sans-serif;
-    font-size: 0.8rem;
-    color: rgba(241, 226, 253, 0.7);
-    border-top: 1px solid rgba(190, 132, 245, 0.4);
-}
 
 /* -------------------------------------------------------------------------- */
 

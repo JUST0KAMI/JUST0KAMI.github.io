@@ -125,7 +125,10 @@ h1 {
   z-index: 1;
 }
 
-
+.caption-content {
+  max-width: 50%;            /* Ne dépasse jamais la moitié de la slide */
+  overflow-wrap: break-word;
+}
 
 .tags {
   display: flex;

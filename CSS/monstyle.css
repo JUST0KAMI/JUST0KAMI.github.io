@@ -85,7 +85,7 @@ h1 {
 
 .slide {
   position: relative; /* Point de repère pour le texte */
-  width: 25%;         /* 100% / 4 slides */
+           /* 100% / 4 slides */
   height: 100%;
   flex-shrink: 0;
 }

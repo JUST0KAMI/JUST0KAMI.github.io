@@ -173,7 +173,10 @@ a:hover {
     100%      { transform: translateX(-80%); }
 }
 
-
+.news-section {
+    display: flex;
+    justify-content: center;
+}
 .news {
     display: flex;
     flex-wrap: wrap;

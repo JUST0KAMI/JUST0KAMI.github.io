@@ -1,3 +1,4 @@
+
 html, body {
     font-size: 100%;
     margin: 0;
@@ -7,7 +8,6 @@ html, body {
     background-color: rgb(27, 0, 53);
 }
 
-/* --- BARRE DU HAUT CORRIGÉE --- */
 .menu {
     width: 100%;
     padding: 15px 0;
@@ -19,8 +19,14 @@ html, body {
     margin: 0 0 15px 0;
 }
 
-.h1, h2, h3 {
+h1, .h1, h2, h3 {
     color: #be84f5;
+}
+
+h1 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
 }
 
 .sousMenu {
@@ -52,14 +58,6 @@ a:hover {
 .boutonMenu:hover {
     color: white;
 }
-
-h1 {
-    text-align: center;
-    font-weight: bold;
-    font-size: 25px;
-}
-
-/* -------------------------------------------------------------------------- */
 
 .sortie_recente {
     display: flex;
@@ -125,9 +123,11 @@ h1 {
     gap: 8px;
 }
 
+.caption-content h1,
 .caption-content h2 {
     margin: 0;
     color: #fff;
+    text-align: left;
 }
 
 .tags {
@@ -153,6 +153,8 @@ h1 {
     max-height: 4em;
     display: -webkit-box;
     -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
     overflow: hidden;
 }
 
@@ -172,7 +174,6 @@ h1 {
     100%      { transform: translateX(-80%); }
 }
 
-/* -------------------------------------------------------------------------- */
 
 .news {
     display: flex;
@@ -180,6 +181,14 @@ h1 {
     justify-content: center;
     gap: 24px;
     padding: 20px;
+}
+
+.news h1,
+.news h2 {
+    width: 100%;
+    text-align: center;
+    color: #be84f5;
+    margin-bottom: 10px;
 }
 
 .news-card {
@@ -229,11 +238,7 @@ h1 {
     flex-grow: 1;
 }
 
-.news h1 {
-    color: white;
-}
 
-/* --- BARRE DU BAS CORRIGÉE --- */
 .bottom-page {
     margin-top: auto;
     padding: 15px 0;
@@ -254,7 +259,6 @@ h1 {
     list-style-type: none;
 }
 
-/* -------------------------------------------------------------------------- */
 
 .topAnime {
     margin: 20px;
@@ -284,7 +288,7 @@ h1 {
     gap: 15px;
     top: 15%;
     left: 2%;
-    width: 70%;
+    width: 100%;
 }
 
 .anime {
@@ -293,7 +297,7 @@ h1 {
     flex-direction: column;
     overflow-wrap: anywhere;
     justify-content: center;
-    width: 24%;
+    width: 30%;
     align-items: center;
     gap: 10px;
 }
@@ -319,38 +323,13 @@ h1 {
     border-color: #be84f5;
 }
 
-.detailAnime {
-    position: fixed;
-    margin-top: 20px;
-    margin-left: 67%;
-    justify-content: center;
-}
-
-.detailAnimeHover {
-    position: fixed;
-    flex-wrap: wrap;
-    border: solid;
-    border-color: black;
-    border-radius: 5px;
-    left: 67%;
-    margin-top: 100px;
-    opacity: 0;
-    width: 22%;
-    font-size: 80%;
-    visibility: hidden;
-    transition: opacity 0.3s ease;
-}
-
-.anime tr {
-    display: flex;
-    border: solid;
-    border-color: brown;
-}
-
+.detailAnime,
+.detailAnimeHover,
+.note,
 .anime:hover + .detailAnimeHover {
-    opacity: 1;
-    visibility: visible;
+    display: none;
 }
+
 
 .listeFAQ {
     position: absolute;
@@ -381,6 +360,9 @@ h1 {
     width: 100%;
     list-style-type: none;
 }
+
+
+
 
 @media screen and (max-width: 768px) {
 

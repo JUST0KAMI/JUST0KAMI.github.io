@@ -433,6 +433,21 @@ a:hover {
         font-size: 16px;
     }
 
+    .news-page {
+        padding: 12px;
+        gap: 16px;
+    }
+
+    .news-banner {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .news-banner-content {
+        padding: 16px;
+        font-size: 16px;
+    }
+
     .bottom-page ul {
         flex-direction: column;
         gap: 10px;

@@ -246,28 +246,6 @@ a:hover {
     flex-grow: 1;
 }
 /*------------------------------------------------------------------------------------*/
-.bottom-page {
-    margin-top: auto;
-    padding: 15px 0;
-    background-color: rgb(16, 6, 26);
-    width: 100%;
-    text-align: center;
-}
-
-.bottom-page ul {
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-}
-
-.bottom-page ul li {
-    list-style-type: none;
-}
-/*------------------------------------------------------------------------------------*/
-
-
 .news-page h2 {
     width: 100%;
     text-align: center;
@@ -323,6 +301,29 @@ a:hover {
     flex-grow: 1;
 }
 /*------------------------------------------------------------------------------------*/
+.bottom-page {
+    margin-top: auto;
+    padding: 15px 0;
+    background-color: rgb(30, 10, 49);
+    width: 100%;
+    text-align: center;
+}
+
+.bottom-page ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.bottom-page ul li {
+    list-style-type: none;
+}
+/*------------------------------------------------------------------------------------*/
+
+
+
 
 @media screen and (max-width: 768px) {
     .menu {

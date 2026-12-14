@@ -276,8 +276,8 @@ a:hover {
 }
 
 .news-banner {
-    margin: 10px;
-    width: 90%;
+    margin: 10px 10px;
+    width: 100%;
     background-color: rgb(255, 255, 255);
     border: 1px solid rgba(190, 132, 245, 0.25);
     border-radius: 8px;

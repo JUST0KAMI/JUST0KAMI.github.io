@@ -278,7 +278,7 @@ a:hover {
 }
 
 .news-banner-img img {
-    width: 100%;
+    width: 90%;
     height: 100%;
     object-fit: cover;
     display: block;
@@ -290,13 +290,23 @@ a:hover {
     flex-grow: 1;
 }
 
-.news-banner-text {
+.news-banner-titre {
     margin: 0;
     padding: 24px 20px;
     font-family: system-ui, -apple-system, sans-serif;
     font-size: 16px;
     font-weight: 500;
     line-height: 1.45;
+    color: #be84f5;
+    flex-grow: 1;
+}
+
+.news-banner-text {
+    margin: 0;
+    padding: 24px 20px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 10px;
+    font-weight: 200;
     color: #be84f5;
     flex-grow: 1;
 }
@@ -439,7 +449,7 @@ a:hover {
     }
 
     .news-banner {
-        width: 100%;
+        width: 90%;
         max-width: 400px;
     }
 

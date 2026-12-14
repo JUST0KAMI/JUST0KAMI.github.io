@@ -272,7 +272,8 @@ a:hover {
 }
 
 .news-banner-img {
-    width: 10%;
+    width: 25%;
+    height: 100%;
     aspect-ratio: 16 / 10;
     overflow: hidden;
 }

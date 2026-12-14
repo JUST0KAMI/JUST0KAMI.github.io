@@ -379,7 +379,26 @@ a:hover {
     }
 
     .bottom-page ul {
+        display: flex;
         flex-direction: column;
+        align-items: center;
         gap: 10px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .bottom-page ul li a {
+        display: block;
+        padding: 10px;
+        background-color: rgba(124, 58, 237, 0.2);
+        border: 1px solid rgba(190, 132, 245, 0.35);
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: bold;
+
+    }
+
+    .bottom-page a:hover {
+        background-color: rgba(124, 58, 237, 0.45);
     }
 }

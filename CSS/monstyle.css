@@ -20,7 +20,7 @@ html, body {
 .menu {
     width: 100%;
     padding: 15px 0;
-    background-color: rgb(32, 4, 58);
+    background-color: rgb(24, 4, 43);
     text-align: center;
 }
 
@@ -314,7 +314,7 @@ a:hover {
 .bottom-page {
     margin-top: auto;
     padding: 15px 0;
-    background-color: rgb(32, 4, 58);
+    background-color: rgb(24, 4, 43);
     width: 100%;
     text-align: center;
 }

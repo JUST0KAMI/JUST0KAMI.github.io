@@ -305,8 +305,8 @@ a:hover {
     margin: 0;
     padding: 24px 20px;
     font-family: system-ui, -apple-system, sans-serif;
-    font-size: 14px;
-    font-weight: 200;
+    font-size: 16px;
+    font-weight: 300;
     color: #be84f5;
     flex-grow: 1;
 }
@@ -451,7 +451,7 @@ a:hover {
     .news-banner {
         width: 90%;
         max-width: 400px;
-        flex-direction: column;
+        
     }
 
     .news-banner-img {
@@ -461,6 +461,7 @@ a:hover {
     .news-banner-content {
         padding: 16px;
         font-size: 16px;
+        flex-direction: column;
     }
 
     .news-banner-titre {

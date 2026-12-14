@@ -375,9 +375,12 @@ a:hover {
     }
 
     .bottom-page ul {
-        margin: 0;
-        padding: 0;
-        flex-direction: column;
-        gap: 10px;
+    margin: 0;
+    padding: 0 24px; 
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 16px;
     }
+
 }

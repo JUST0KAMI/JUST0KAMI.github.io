@@ -374,6 +374,9 @@ a:hover {
         font-size: 16px; 
     }
 
+    .bottom-page {
+        width: 90%;
+    }
     .bottom-page ul {
         flex-direction: column;
         gap: 10px;

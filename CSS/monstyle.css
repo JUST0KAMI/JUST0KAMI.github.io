@@ -344,18 +344,18 @@ a:hover {
 
     .tag {
         padding: 3px 7px;
-        font-size: 10.4px; 
+        font-size: 10px; 
     }
 
     .synopsis {
-        font-size: 13.6px; 
+        font-size: 14px; 
         -webkit-line-clamp: 2;
         max-height: 2.8em;
     }
 
     .bouton-visionner {
         padding: 8px 14px;
-        font-size: 13.6px; 
+        font-size: 14px; 
         margin-top: 4px;
     }
 
@@ -375,7 +375,7 @@ a:hover {
     }
 
     .bottom-page ul {
-        padding: 0 10px;
+        padding: 0 5px;
         flex-direction: column;
         gap: 10px;
     }

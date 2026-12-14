@@ -268,6 +268,59 @@ a:hover {
 /*------------------------------------------------------------------------------------*/
 
 
+.news h2 {
+    width: 100%;
+    text-align: center;
+    color: #be84f5;
+    margin: 0 0 16px 0;
+}
+
+.news-banner {
+    width: 90%;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgba(190, 132, 245, 0.25);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.news-banner:hover {
+    transform: translateY(-4px);
+    border-color: #be84f5;
+}
+
+.news-banner-img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+
+.news-banner-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.news-banner-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.news-banner-text {
+    margin: 0;
+    padding: 24px 20px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.45;
+    color: #be84f5;
+    flex-grow: 1;
+}
 /*------------------------------------------------------------------------------------*/
 
 @media screen and (max-width: 768px) {

@@ -310,6 +310,14 @@ a:hover {
     color: #be84f5;
     flex-grow: 1;
 }
+
+.voir-plus {
+    padding: 3px 5px;
+    font-weight: bold;
+    color: #fff;
+    background: #7c3aed;
+    border-radius: 8px;
+}
 /*------------------------------------------------------------------------------------*/
 .bottom-page {
     margin-top: auto;

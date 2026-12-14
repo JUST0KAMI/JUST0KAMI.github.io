@@ -1,4 +1,8 @@
-
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
 
 html, body {
     width: 100%;
@@ -143,7 +147,7 @@ a:hover {
 
 .tag {
     padding: 6px 12px;
-    font-size: 12px; /* 0.75rem */
+    font-size: 12px; 
     font-weight: bold;
     color: rgb(241, 226, 253);
     background: rgba(124, 58, 237, 0.25);
@@ -254,15 +258,13 @@ a:hover {
     margin: 0;
     padding: 0;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
     align-items: center;
 }
 
 .bottom-page ul li {
     list-style-type: none;
 }
-
-
 
 @media screen and (max-width: 768px) {
     .menu {
@@ -286,7 +288,7 @@ a:hover {
     }
 
     .boutonMenu {
-        width: 90%;
+        width: 100%;
         display: block;
         text-align: center;
     }
@@ -306,7 +308,7 @@ a:hover {
     }
 
     .sortie_recente {
-        padding: 10px;
+        padding: 12px;
     }
 
     .slider {
@@ -342,18 +344,18 @@ a:hover {
 
     .tag {
         padding: 3px 7px;
-        font-size: 10px; 
+        font-size: 10.4px; 
     }
 
     .synopsis {
-        font-size: 14px; 
+        font-size: 13.6px; 
         -webkit-line-clamp: 2;
         max-height: 2.8em;
     }
 
     .bouton-visionner {
         padding: 8px 14px;
-        font-size: 14px;
+        font-size: 13.6px; 
         margin-top: 4px;
     }
 
@@ -364,12 +366,12 @@ a:hover {
 
     .news-card {
         width: 100%;
-        max-width: 360px;
+        max-width: 400px;
     }
 
     .newsTitre {
         padding: 16px;
-        font-size: 16px;
+        font-size: 16px; 
     }
 
     .bottom-page ul {

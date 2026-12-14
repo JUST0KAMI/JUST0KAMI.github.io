@@ -235,7 +235,7 @@ a:hover {
     flex-grow: 1;
 }
 
-.newsTitre {
+.news-titre {
     margin: 0;
     padding: 24px 20px;
     font-family: system-ui, -apple-system, sans-serif;
@@ -439,7 +439,7 @@ a:hover {
         max-width: 400px;
     }
 
-    .newsTitre {
+    .new-titre {
         padding: 16px;
         font-size: 16px;
     }
@@ -455,6 +455,11 @@ a:hover {
     }
 
     .news-banner-content {
+        padding: 16px;
+        font-size: 16px;
+    }
+
+    .news-banner-titre {
         padding: 16px;
         font-size: 16px;
     }

@@ -476,6 +476,9 @@ a:hover {
         flex-direction: column;
     }
 
+    .news-banner-text {
+        overflow-wrap: break-word;
+    }
     .news-banner-titre {
         padding: 16px;
         font-size: 16px;

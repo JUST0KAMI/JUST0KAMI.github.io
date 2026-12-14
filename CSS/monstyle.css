@@ -293,7 +293,7 @@ a:hover {
 }
 
 .news-banner-img {
-    width: 100%;
+    width: 10%;
     aspect-ratio: 16 / 10;
     overflow: hidden;
 }

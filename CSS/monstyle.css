@@ -374,13 +374,12 @@ a:hover {
         font-size: 16px; 
     }
 
-    .bottom-page ul {
-    margin: 0;
-    padding: 0 24px; 
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    gap: 16px;
+    .bottom-page {
+        padding: 16px 24px; 
     }
 
+    .bottom-page ul {
+        flex-direction: column;
+        gap: 10px;
+    }
 }

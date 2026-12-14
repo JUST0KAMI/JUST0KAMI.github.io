@@ -375,7 +375,7 @@ a:hover {
     }
 
     .bottom-page ul {
-        padding: 0 24px;
+        padding: 0 10px;
         flex-direction: column;
         gap: 10px;
     }

@@ -271,14 +271,14 @@ a:hover {
 }
 
 .news-banner-img {
-    width: 25%;
+    width: 100%;
     height: 100%;
     aspect-ratio: 16 / 10;
     overflow: hidden;
 }
 
 .news-banner-img img {
-    width: 90%;
+    width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;

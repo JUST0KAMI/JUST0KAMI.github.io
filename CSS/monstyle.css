@@ -254,7 +254,7 @@ a:hover {
     margin: 0;
     padding: 0;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
     align-items: center;
 }
 
@@ -262,108 +262,7 @@ a:hover {
     list-style-type: none;
 }
 
-.topAnime {
-    margin: 20px auto;
-    padding: 20px;
-    width: 90%;
-    max-width: 1200px;
-}
 
-.entete {
-    text-align: center;
-}
-
-.subtete {
-    display: flex;
-    gap: 20px;
-    margin-top: 10px;
-    padding: 15px;
-}
-
-.listeAnime {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    width: 100%;
-}
-
-.anime {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    overflow-wrap: anywhere;
-    justify-content: center;
-    width: 30%;
-    align-items: center;
-    gap: 10px;
-}
-
-.anime a {
-    display: flex;
-    text-align: center;
-    color: rgb(164, 125, 224);
-}
-
-.anime img {
-    display: flex;
-    border-radius: 15px;
-    width: 70%;
-    object-fit: cover;
-    aspect-ratio: 2/3;
-    transition: transform 0.5s;
-}
-
-.anime img:hover {
-    transform: scale(1.1);
-    border: solid;
-    border-color: #be84f5;
-}
-
-.detailAnime,
-.detailAnimeHover,
-.note,
-.anime:hover + .detailAnimeHover {
-    display: none;
-}
-
-.listeFAQ {
-    margin: 20px auto;
-    padding: 20px;
-    background-color: brown;
-    width: 80%;
-    max-width: 900px;
-    border-radius: 8px;
-}
-
-.listeFAQ ul {
-    margin: 0;
-    padding: 0;
-}
-
-.listeFAQ ul li {
-    color: black;
-    list-style-type: none;
-}
-
-.licence {
-    margin: 20px auto;
-    padding: 20px;
-    background-color: blueviolet;
-    width: 50%;
-    max-width: 700px;
-    border-radius: 8px;
-}
-
-.licence ul {
-    margin: 0;
-    padding: 0;
-}
-
-.licence ul li {
-    text-align: center;
-    width: 100%;
-    list-style-type: none;
-}
 
 @media screen and (max-width: 768px) {
     .menu {

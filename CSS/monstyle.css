@@ -14,13 +14,13 @@ html, body {
     font-size: 100%;
     display: flex;
     flex-direction: column;
-    background-color: rgb(27, 0, 53);
+    background-color: rgb(59, 4, 110);
 }
 
 .menu {
     width: 100%;
     padding: 15px 0;
-    background-color: rgb(25, 0, 49);
+    background-color: rgb(16, 6, 26);
     text-align: center;
 }
 
@@ -249,7 +249,7 @@ a:hover {
 .bottom-page {
     margin-top: auto;
     padding: 15px 0;
-    background-color: #11002798;
+    background-color: rgb(16, 6, 26);
     width: 100%;
     text-align: center;
 }
@@ -265,6 +265,9 @@ a:hover {
 .bottom-page ul li {
     list-style-type: none;
 }
+/*------------------------------------------------------------------------------------*/
+
+
 /*------------------------------------------------------------------------------------*/
 
 @media screen and (max-width: 768px) {

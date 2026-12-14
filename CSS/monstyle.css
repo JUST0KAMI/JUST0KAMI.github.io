@@ -117,7 +117,7 @@ a:hover {
     padding: 24px 36px;
     color: #fff;
     background: linear-gradient(to right, rgba(11, 15, 25, 0.95) 0%, rgba(11, 15, 25, 0) 80%);
-    
+    z-index: 1;
 }
 
 .caption-content {
@@ -407,7 +407,7 @@ a:hover {
     }
 
     .sortie_recente {
-        padding: 12px;
+        padding: 10px;
     }
 
     .slider {
@@ -471,31 +471,6 @@ a:hover {
     .newsTitre {
         padding: 16px;
         font-size: 16px;
-    }
-
-    .topAnime {
-        margin: 10px 0;
-        padding: 10px;
-        width: 100%;
-    }
-
-    .subtete {
-        flex-direction: column;
-        padding: 10px;
-    }
-
-    .listeAnime {
-        justify-content: center;
-    }
-
-    .anime {
-        width: 45%;
-    }
-
-    .listeFAQ,
-    .licence {
-        width: 92%;
-        margin: 15px auto;
     }
 
     .bottom-page ul {

@@ -267,11 +267,10 @@ a:hover {
 }
 
 @media screen and (max-width: 768px) {
-
-    .bottom-page,
-    .menu {
+    .menu,
+    .bottom-page {
         height: auto;
-        padding: 14px 12px;
+        padding: 14px 20px;
     }
 
     .menu h1 {
@@ -280,8 +279,8 @@ a:hover {
         text-align: center;
     }
 
-    .bottom-page ul,
-    .sousMenu ul {
+    .sousMenu ul,
+    .bottom-page ul {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -290,16 +289,17 @@ a:hover {
         gap: 8px;
     }
 
-    .bottom-page ul li
-    .boutonMenu {
+    .boutonMenu,
+    .bottom-page ul li {
         width: 100%;
         display: block;
         text-align: center;
     }
 
-    .bottom-page ul li a
-    .boutonMenu a {
+    .boutonMenu a,
+    .bottom-page ul li a {
         display: block;
+        width: 100%;
         padding: 10px;
         background-color: rgba(124, 58, 237, 0.2);
         border: 1px solid rgba(190, 132, 245, 0.35);
@@ -308,9 +308,10 @@ a:hover {
         font-weight: bold;
     }
 
-    .bottom-page ul li a:hover
-    .boutonMenu a:hover {
+    .boutonMenu a:hover,
+    .bottom-page ul li a:hover {
         background-color: rgba(124, 58, 237, 0.45);
+        color: white;
     }
 
     .sortie_recente {
@@ -339,7 +340,7 @@ a:hover {
 
     .caption-content h1,
     .caption-content h2 {
-        font-size: 20px; 
+        font-size: 20px;
         margin: 0;
         text-align: left;
     }
@@ -350,18 +351,18 @@ a:hover {
 
     .tag {
         padding: 3px 7px;
-        font-size: 10px; 
+        font-size: 10.4px;
     }
 
     .synopsis {
-        font-size: 14px; 
+        font-size: 13.6px;
         -webkit-line-clamp: 2;
         max-height: 2.8em;
     }
 
     .bouton-visionner {
         padding: 8px 14px;
-        font-size: 14px; 
+        font-size: 13.6px;
         margin-top: 4px;
     }
 
@@ -377,7 +378,6 @@ a:hover {
 
     .newsTitre {
         padding: 16px;
-        font-size: 16px; 
+        font-size: 16px;
     }
-
 }

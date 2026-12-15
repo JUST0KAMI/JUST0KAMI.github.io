@@ -631,7 +631,6 @@ a:hover {
         border: 1px solid #ccc;
         box-shadow: none;
         break-inside: avoid;
-        page-break-inside: avoid;
         text-align: center;
     }
 
